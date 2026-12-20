@@ -45,7 +45,7 @@ jobs:
           release: R2026a
           products: Simulink
       - name: Analyze, test, inspect models, and verify the source archive
-        uses: matlab-actions/run-command@3a38b0a384acc7d5809d8ba153596caa17e91ae8 # v3
+        uses: matlab-actions/run-command@6ae2bf9f18a9a17cac2dea4f3b7c57b15ab36fde # v3
         with:
           command: buildtool -continueOnFailure check test archive
       - name: Retain exact-commit evidence, including failures
